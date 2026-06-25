@@ -1,0 +1,13 @@
+{
+  "labels": {
+    "alertname": "HighErrorRate",
+    "service": "checkout-api",
+    "severity": "critical"
+  },
+  "annotations": {
+    "summary": "checkout-api is returning 500 Internal Server Error on /pay endpoint",
+    "stack_trace": "psycopg2.OperationalError: connection refused to database 'orders'"
+  },
+  "endpoint": "/pay",
+  "startsAt": "2026-06-20T10:15:00Z"
+}
